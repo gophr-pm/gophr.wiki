@@ -3,7 +3,13 @@ The indexer is a core component of the Gophr infrastructure and is located in th
 ### Responsibility
 It's responsible for aggregating important and popular go packages from the community and storing them in our own internal database. 
 
-It's job is to make sure that we regularly index all (or the most important) go packages from a source (Github).
+It's job is to make sure that we regularly index all (or the most important) go packages from a datasources. We need localized information about packages to provide fast a resilient up to date information for users, and to monitor statistical information related to packages that we generate via activity through Gophr.
 
 ### Data sources
-We currently only support packages from Github for now, but we collect from a two different places in particular. This first being from Google themselves at `godoc.org/index`. Godoc contains an automatically curated list of go packages from across the community. 
+We currently only support packages from Github for now as 90% of go packages are hosted there. We collect the packages from a two different places in particular. 
+
+This first being from Google themselves at `godoc.org/index`. Godoc contains an automatically curated list of go packages from across the community. 
+
+The second being awesome-go, a manually curated list of the most important and pivotal packages hand picked from the community. A highly respected source in the community.
+
+ 
