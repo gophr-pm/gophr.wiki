@@ -124,4 +124,27 @@ You should have something that looks like this (but empty).
 
 ### Building Images
 
-Now we want to build all of
+Now we want to build all of images from scratch so we can cycle them into our kubernetes cluster.
+
+```sh
+$ gophrctl build 
+```
+
+> It may take a little while to build all the images at first
+
+### Cycling the images
+
+Now that all of our images are built we need to cycle them into our cluster.
+
+```sh
+$ gophrctl cycle
+```
+
+### We're finished!
+
+Retrieve your kuberenetes ip:
+```sh
+$ minikube ip
+```
+
+Then try hitting `https://MINIKUBE_IP:30443` to get the dev web page up.
