@@ -103,7 +103,7 @@ GLOBAL OPTIONS:
    --version, -v      print the version
 ``` 
 
-### Getting minikube up and running
+## Getting minikube up and running
 
 Now that we have all of our dependencies installed we'll want to get our kubernetes cluster up and running.
 
