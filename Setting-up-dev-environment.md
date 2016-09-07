@@ -6,7 +6,7 @@ Before you continue with the installation process you should be aware of a few p
 
 > You must follow the entire installation process. If you have any questions feel free to jump in the [Gophr slack](gophrpm.slack.com) and ask for help from @shikkic or @skeswa.
 
-## Preparing our environment
+## Clone Gophr repo
 
 Before we begin installing all of our dependencies we'll want to clone the repo down.
 
