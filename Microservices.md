@@ -1,3 +1,11 @@
+We run a microservice architecture that hosts several different services. Here is high level of those services.
+
+- API
+- DB
+- [Indexer](https://github.com/skeswa/gophr/wiki/Microservices#indexer)
+- Router
+- Web
+
 # Indexer
 
 The indexer is a core component of the Gophr infrastructure and is located in the main `gophr` repo in `gophr/indexer`.
