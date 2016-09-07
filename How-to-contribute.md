@@ -1,6 +1,6 @@
 ### Hello and welcome! I'm glad you're interested in contributing to Gophr!
 
-In order to contribute to the Gophr project you will need to do a few things, here is a checklist that everyone should follow. 
+In order to contribute to the Gophr project you will need to do a few things, here is a checklist that you'll need to follow when making PRs to the project. 
 
 1. Setup Dev Environment
 2. All PRs must include tests (if your PR also breaks any tests, fix them)
