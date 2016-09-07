@@ -12,7 +12,7 @@ We run a microservice architecture on kubernetes that hosts several different se
 
 # Indexer
 
-The indexer is a core component of the Gophr infrastructure and is located in the main `gophr` repo in `gophr/indexer`.
+The indexer is a core component of the Gophr infrastructure and is located in the main `gophr` repo in `gophr/indexer`. It's also currently set to run on a cron job at 3am everyday.
 
 ### Responsibility
 
