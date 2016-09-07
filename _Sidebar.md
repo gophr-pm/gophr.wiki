@@ -1,3 +1,3 @@
 Need help?
 
-Check out our slack gophrpm.slack.com
+Check out our [slack channel](gophrpm.slack.com)
