@@ -1,6 +1,6 @@
 Our environment is based around kubernetes in both production and dev. So there are a few dependencies you will need before continuing. 
 
-### Install Kubectl
+## Install Kubectl
 
 This provides us with the `kubectl` binary that our dev environment will use to manage pod replication and cycling.
 
