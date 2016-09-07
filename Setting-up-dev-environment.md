@@ -1,6 +1,18 @@
+# Prerequisites
+- Must have go installed properly
+- Must be on MacOSX or Linux (Sorry Windows)
+
+## Clone the repo
+
+```
+$ cd REPO_PATH && git@github.com:skeswa/gophr.git
+```
+
+## Install the gophrctl binary
+
 Our environment is based around kubernetes in both production and dev. So there are a few dependencies you will need before continuing. 
 
-## Install Kubectl
+## Installing Kubectl
 
 This provides us with the `kubectl` binary that our dev environment will use to manage pod replication and cycling.
 
