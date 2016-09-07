@@ -18,8 +18,11 @@ We use a Cassandra db cluster for both prod and development. Our tables are as f
 
 | Column Name  | Description |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| packages  | Content Cell  |
+| github_api_key  | Our internal github lib requires api keys to make requests so we store them in our db here |
+...
+
+#### Storing packages
 
 # Indexer
 
