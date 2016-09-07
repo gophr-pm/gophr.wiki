@@ -2,10 +2,10 @@
 
 In order to contribute to the Gophr project you will need to do a few things, here is a checklist that you'll need to follow when making PRs to the project. 
 
-1. [Setup Dev Environment](https://github.com/skeswa/gophr/wiki/How-to-contribute#setting-up-dev-evironment)
-2. All PRs must include tests
+1. [Setup Dev Environment](https://github.com/skeswa/gophr/wiki/How-do-I-contribute%3F#setting-up-dev-evironment)
+2. [All PRs must include tests](https://github.com/skeswa/gophr/wiki/How-do-I-contribute%3F#all-prs-must-include-tests)
 3. If your PR breaks any tests, you will need to fix them
-3. PRs must have proper labels
+4. [PRs must have proper labels](https://github.com/skeswa/gophr/wiki/How-do-I-contribute%3F#prs-must-have-proper-labels)
 
 
 #### Setting up dev evironment
