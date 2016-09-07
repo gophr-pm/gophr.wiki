@@ -1,4 +1,4 @@
-We run a microservice architecture that hosts several different services. Here is high level of those services.
+We run a microservice architecture on kubernetes that hosts several different services. Here is high level of those services.
 
 - API
 - DB
