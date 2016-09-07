@@ -12,11 +12,13 @@ Before we begin installing all of our dependencies we'll want to clone the repo 
 $ git clone git@github.com:skeswa/gophr.git
 ```
 
-## Install the gophrctl binary
+## Installing binaries 
+
+### Install the gophrctl binary
 
 Our environment is based around kubernetes in both production and dev. So there are a few dependencies you will need before continuing. 
 
-## Installing Kubectl
+### Installing Kubectl
 
 This provides us with the `kubectl` binary that our dev environment will use to manage pod replication and cycling.
 
