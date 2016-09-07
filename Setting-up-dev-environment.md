@@ -153,6 +153,8 @@ $ minikube ip
 
 Then try hitting `https://MINIKUBE_IP:30443` to get the dev web page up.
 
+![imgur](http://i.imgur.com/Ieznq03.png)
+
 You can also try making a mock go get request your local dev by running:
 ```sh
 $ go get --insecure https://MINIKUBE_IP:30443/$REPO_NAME/$AUTHOR_NAME@(semver or SHA)
