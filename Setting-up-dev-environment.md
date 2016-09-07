@@ -1,11 +1,27 @@
 Our environment is based around kubernetes in both production and dev. So there are a few dependencies you will need before continuing. 
 
-### Install Kubernetes
+### Install Kubectl
 
 This provides us with the `kubectl` binary that our dev environment will use to manage pod replication and cycling.
 
+Download kubectl from the Kubernetes release artifact site with the curl tool.
+
+#### Download kubectl Linux binary
+```sh
+$ curl -O https://storage.googleapis.com/kubernetes-release/release/v1.3.4/bin/linux/amd64/kubectl
+On an OS X workstation, replace linux in the URL above with darwin:
 ```
-Install kuber
+
+#### Download kubectl MacOSX binary
+```sh
+$ curl -O https://storage.googleapis.com/kubernetes-release/release/v1.3.4/bin/darwin/amd64/kubectl
+After downloading the binary, ensure it is executable and move it into your PATH:
+```
+
+#### Permissions and Moving Binary to /bin
+```sh
+$ chmod +x kubectl
+$ mv kubectl /usr/local/bin/kubectl
 ```
 
 ### Install Minikube
