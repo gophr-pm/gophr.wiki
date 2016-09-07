@@ -122,6 +122,10 @@ $ minikube dashboard
 You should have something that looks like this (but empty).
 ![Imgur](http://i.imgur.com/7w5IkGZ.png)
 
+### Building your own secrets
+
+// TODO 
+
 ### Building Images
 
 Now we want to build all of images from scratch so we can cycle them into our kubernetes cluster.
