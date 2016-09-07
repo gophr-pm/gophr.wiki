@@ -1,11 +1,15 @@
-# Prerequisites
+Before you continue with the installation process you should be aware of a few prerequisites. 
+
+### Prerequisites
 - Must have go installed properly
 - Must be on MacOSX or Linux (Sorry Windows)
 
-## Clone the repo
+## Preparing our environment
+
+Before we begin installing all of our dependencies we'll want to clone the repo down.
 
 ```
-$ cd REPO_PATH && git@github.com:skeswa/gophr.git
+$ git clone git@github.com:skeswa/gophr.git
 ```
 
 ## Install the gophrctl binary
