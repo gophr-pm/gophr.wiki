@@ -18,4 +18,6 @@ Testing is a important part of maintaining the gophr codebase and helps to assur
 
 #### PRs must have proper labels
 
-When creating a PR make sure to give it a proper 
+When creating a PR make sure to give it the proper labels so we can quickly prioritize PRs easier.
+
+
