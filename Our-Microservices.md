@@ -2,7 +2,7 @@ We run a microservice architecture on kubernetes that hosts several different se
 
 - API
 - DB
-- [Indexer](https://github.com/skeswa/gophr/wiki/Microservices#indexer)
+- [Indexer](https://github.com/skeswa/gophr/wiki/Our-Microservices#indexer)
 - Router
 - Web
 
