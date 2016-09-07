@@ -11,6 +11,11 @@ We run a microservice architecture on kubernetes that hosts several different se
 The indexer is a core component of the Gophr infrastructure and is located in the main `gophr` repo in `gophr/indexer`.
 
 ### Responsibility
+
+- Fetch and store internally any new packages from Godoc.org / awesome_go
+- For each package stored internally, fetch and refresh metadata for that repo on github
+- For each package if it no longer exists on Github remove it from our index
+
 It's responsible for aggregating important and popular go packages from the community and storing them in our own internal database. 
 
 It's job is to make sure that we regularly index all (or the most important) go packages from a datasources. We need localized information about packages to provide fast a resilient up to date information for users, and to monitor statistical information related to packages that we generate via activity through Gophr.
