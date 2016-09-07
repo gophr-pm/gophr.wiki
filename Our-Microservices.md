@@ -6,9 +6,9 @@ We run a microservice architecture on kubernetes that hosts several different se
 - Router
 - Web
 
-# API
+## API
 
-# DB
+## DB
 
 We use a Cassandra db cluster for both prod and development. Our tables are as follows.
 
@@ -24,7 +24,7 @@ We use a Cassandra db cluster for both prod and development. Our tables are as f
 
 #### Storing packages
 
-# Indexer
+## Indexer
 
 The indexer is a core component of the Gophr infrastructure and is located in the main `gophr` repo in `gophr/indexer`. It's also currently set to run on a cron job at 3am everyday.
 
@@ -51,7 +51,7 @@ The second being awesome-go, a manually curated list of the most important and p
 
 The Github Indexer is a sub component that runs as job inside the indexer. For go dependency in our DB we fetch important repo metadata such as `star_gazers` or star count of a repo to provide important ranking heuristics.
 
-# Router
+## Router
 
-# Web
+## Web
  
