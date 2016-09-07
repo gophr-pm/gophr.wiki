@@ -56,7 +56,7 @@ curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.9.0/miniku
 curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.9.0/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 ```
 
-### Install the gophrctl binary
+### Gophrctl
 
 Gophrctl is an house cli for controlling our production and dev environments. We interface easily with `minikube` and build images, cycle pods, create secrets, and more.
 
