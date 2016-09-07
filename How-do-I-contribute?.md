@@ -20,4 +20,4 @@ Testing is a important part of maintaining the gophr codebase and helps to assur
 
 When creating a PR make sure to give it the proper labels so we can quickly prioritize PRs easier.
 
-[](http://i.imgur.com/4f1pgIA.png)
+![](http://i.imgur.com/4f1pgIA.png)
