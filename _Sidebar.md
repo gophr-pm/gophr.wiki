@@ -1,3 +1,3 @@
 Need help?
 
-Check out our [slack channel](gophrpm.slack.com) @shikkic or @skeswa
+Check out the [Gophr slack](gophrpm.slack.com) @shikkic or @skeswa
