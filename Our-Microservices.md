@@ -10,6 +10,17 @@ We run a microservice architecture on kubernetes that hosts several different se
 
 # DB
 
+We use a Cassandra db cluster for both prod and development. Our tables are as follows.
+
+| Keyspace Name |
+| ------------- |
+|     gophr     |
+
+| Column Name  | Description |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 # Indexer
 
 The indexer is a core component of the Gophr infrastructure and is located in the main `gophr` repo in `gophr/indexer`. It's also currently set to run on a cron job at 3am everyday.
