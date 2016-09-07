@@ -102,3 +102,26 @@ GLOBAL OPTIONS:
    --help, -h         show help
    --version, -v      print the version
 ``` 
+
+### Getting minikube up and running
+
+Now that we have all of our dependencies installed we'll want to get our kubernetes cluster up and running.
+
+#### Start minikube
+
+First we need to make sure minikube is running.
+```sh
+$ minikube start
+```
+
+After minikube is up and running we can open up a dashboard and use it to manage our pods that will run.
+```
+$ minikube dashboard
+```
+
+You should have something that looks like this (but empty).
+![Imgur](http://i.imgur.com/7w5IkGZ.png)
+
+### Building Images
+
+Now we want to build all of
