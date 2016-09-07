@@ -4,6 +4,8 @@ Before you continue with the installation process you should be aware of a few p
 - Must have go installed properly
 - Must be on MacOSX or Linux (Sorry Windows)
 
+> You must follow the entire installation process. If you have any questions feel free to jump in the [Gophr slack](gophrpm.slack.com) and ask for help from @shikkic or @skeswa.
+
 ## Preparing our environment
 
 Before we begin installing all of our dependencies we'll want to clone the repo down.
