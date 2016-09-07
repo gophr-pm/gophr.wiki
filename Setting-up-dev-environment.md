@@ -8,7 +8,7 @@ Before you continue with the installation process you should be aware of a few p
 
 Before we begin installing all of our dependencies we'll want to clone the repo down.
 
-```
+```sh
 $ git clone git@github.com:skeswa/gophr.git
 ```
 
@@ -16,9 +16,9 @@ $ git clone git@github.com:skeswa/gophr.git
 
 Our environment is based around kubernetes in both production and dev. So there are a few dependencies you will need before continuing. 
 
-### Installing Kubectl
+### Kubectl
 
-This provides us with the `kubectl` binary that our dev environment will use to manage pod replication and cycling.
+This provides us with the `kubectl` binary that our dev environment will use to manage pod replication and cycling in our Kubernetes cluster.
 
 Download kubectl from the Kubernetes release artifact site with the curl tool.
 
@@ -40,12 +40,20 @@ $ chmod +x kubectl
 $ mv kubectl /usr/local/bin/kubectl
 ```
 
-### Install Minikube
+### Minikube
 
-Minikube is what lets us actually create a Kubernetes cluster locally and with ease. It provides a `minikube` binary that makes the process very simple and easy.
+Minikube is what lets us actually create a Kubernetes cluster locally for dev and with ease too. It provides a `minikube` binary that makes the process very simple and easy.
 
+#### Install Minikube Linux binary
+
+```sh
+curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.9.0/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 ```
-$ install minikube
+
+#### Install Minikube MacOSX Binary
+
+```sh
+curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.9.0/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 ```
 
 ### Install the gophrctl binary
