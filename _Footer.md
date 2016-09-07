@@ -1,1 +1,1 @@
-Questions, comments, concerns? Feel free to open an issue or reach out to @Shikkic or @skeswa
+Questions, comments, concerns? Feel free to open an issue or reach out on gophrpm.slack.com @Shikkic or @skeswa
