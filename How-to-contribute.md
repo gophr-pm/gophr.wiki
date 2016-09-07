@@ -1,1 +1,1 @@
-test
+In order to contribute to the Gophr project you will need to do a few things. First and the most important you will need to go install the dev environment [here](https://github.com/skeswa/gophr/wiki/Setting-up-dev-environment). 
