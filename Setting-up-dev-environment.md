@@ -49,13 +49,13 @@ Minikube is what lets us actually create a Kubernetes cluster locally for dev an
 #### Install Minikube Linux binary
 
 ```sh
-curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.9.0/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
+$ curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.9.0/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 ```
 
 #### Install Minikube MacOSX Binary
 
 ```sh
-curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.9.0/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
+$ curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.9.0/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 ```
 
 > If you don't feel comfortable executing these commands listed above you can also find the official installation instructions for latest releases [here](https://github.com/kubernetes/minikube/releases)
@@ -89,3 +89,15 @@ GLOBAL OPTIONS:
    --help, -h         show help
    --version, -v      print the version
 ``` 
+
+#### Install Gophrctl binary
+
+Navigate to the gophr repo you cloned earlier, and go to `../infra/gophrctl`
+```sh
+$ cd $GOPHR_PATH/infra/gophrctl && go install
+```
+
+This should build and place the binary in your `PATH`. You should now be able to run:
+```sh
+$ gophrctl 
+```
