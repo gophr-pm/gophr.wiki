@@ -14,8 +14,6 @@ $ git clone git@github.com:skeswa/gophr.git
 
 ## Installing binaries 
 
-### Install the gophrctl binary
-
 Our environment is based around kubernetes in both production and dev. So there are a few dependencies you will need before continuing. 
 
 ### Installing Kubectl
@@ -49,3 +47,33 @@ Minikube is what lets us actually create a Kubernetes cluster locally and with e
 ```
 $ install minikube
 ```
+
+### Install the gophrctl binary
+
+Gophrctl is an house cli for controlling our production and dev environments. We interface easily with `minikube` and build images, cycle pods, create secrets, and more.
+
+```
+NAME:
+   gophrctl - Manages the gophr development and deployment environment.
+
+USAGE:
+   gophrctl [global options] command [command options] [arguments...]
+
+VERSION:
+   0.0.1
+
+COMMANDS:
+     build    Updates module images
+     cycle    Re-creates a module in kubernetes
+     log      Logs module's container output to stdout
+     ssh      Starts a shell session within a module's container
+     update   Updates module kubernetes definition
+     secrets  Deals with confidential data
+     help, h  Shows a list of commands or help for one command
+
+GLOBAL OPTIONS:
+   --env value        gophr execution environment (default: "dev")
+   --repo-path value  path to the gophr repository (default: "/Users/shikkic/dev/go/src/github.com/skeswa/gophr")
+   --help, -h         show help
+   --version, -v      print the version
+``` 
