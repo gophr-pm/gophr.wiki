@@ -64,7 +64,20 @@ $ curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.9.0/mini
 
 Gophrctl is an house cli for controlling our production and dev environments. We interface easily with `minikube` and build images, cycle pods, create secrets, and more.
 
+#### Install Gophrctl binary
+
+Navigate to the gophr repo you cloned earlier, and go to `../infra/gophrctl`
+```sh
+$ cd $GOPHR_PATH/infra/gophrctl && go install
 ```
+
+This should build and place the binary in your `PATH`. You should now be able to run:
+```sh
+$ gophrctl 
+```
+
+You should see something like this
+```sh
 NAME:
    gophrctl - Manages the gophr development and deployment environment.
 
@@ -89,15 +102,3 @@ GLOBAL OPTIONS:
    --help, -h         show help
    --version, -v      print the version
 ``` 
-
-#### Install Gophrctl binary
-
-Navigate to the gophr repo you cloned earlier, and go to `../infra/gophrctl`
-```sh
-$ cd $GOPHR_PATH/infra/gophrctl && go install
-```
-
-This should build and place the binary in your `PATH`. You should now be able to run:
-```sh
-$ gophrctl 
-```
