@@ -22,5 +22,9 @@ This first being from Google themselves at `godoc.org/index`. Godoc contains an 
 
 The second being awesome-go, a manually curated list of the most important and pivotal packages hand picked from the community. A highly respected source in the community.
 
+### Sub components
 
+#### Github Indexer 
+
+The Github Indexer is a sub component that runs as job inside the indexer. For go dependency in our DB we fetch important repo metadata such as `star_gazers` or star count of a repo to provide important ranking heuristics.
  
