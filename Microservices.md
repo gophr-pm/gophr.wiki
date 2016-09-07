@@ -6,6 +6,10 @@ We run a microservice architecture on kubernetes that hosts several different se
 - Router
 - Web
 
+# API
+
+# DB
+
 # Indexer
 
 The indexer is a core component of the Gophr infrastructure and is located in the main `gophr` repo in `gophr/indexer`.
@@ -32,4 +36,8 @@ The second being awesome-go, a manually curated list of the most important and p
 #### Github Indexer 
 
 The Github Indexer is a sub component that runs as job inside the indexer. For go dependency in our DB we fetch important repo metadata such as `star_gazers` or star count of a repo to provide important ranking heuristics.
+
+# Router
+
+# Web
  
