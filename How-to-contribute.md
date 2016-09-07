@@ -1,1 +1,11 @@
-In order to contribute to the Gophr project you will need to do a few things. First and the most important you will need to go install the dev environment [here](https://github.com/skeswa/gophr/wiki/Setting-up-dev-environment). 
+### Hello and welcome! I'm glad you're interested in contributing to Gophr!
+
+In order to contribute to the Gophr project you will need to do a few things, here is a checklist that everyone should follow. 
+
+1. Setup Dev Environment
+2. 
+
+
+#### Setting up dev evironment
+
+First and the most important step you will need to take is to install the dev environment and it get it up and running [here](https://github.com/skeswa/gophr/wiki/Setting-up-dev-environment). 
