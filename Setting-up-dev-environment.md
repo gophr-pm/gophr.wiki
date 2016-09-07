@@ -2,7 +2,7 @@ Before you continue with the installation process you should be aware of a few p
 
 ### Prerequisites
 - Must have go installed properly
-- Must be on MacOSX or Linux (Sorry Windows)
+- Must be on MacOS or Linux (Sorry Windows)
 
 > You must follow the entire installation process. If you have any questions feel free to jump in the [Gophr slack](gophrpm.slack.com) and ask for help from @shikkic or @skeswa.
 
@@ -30,7 +30,7 @@ $ curl -O https://storage.googleapis.com/kubernetes-release/release/v1.3.4/bin/l
 On an OS X workstation, replace linux in the URL above with darwin:
 ```
 
-#### Download kubectl MacOSX binary
+#### Download kubectl MacOS binary
 ```sh
 $ curl -O https://storage.googleapis.com/kubernetes-release/release/v1.3.4/bin/darwin/amd64/kubectl
 After downloading the binary, ensure it is executable and move it into your PATH:
@@ -52,7 +52,7 @@ Minikube is what lets us actually create a Kubernetes cluster locally for dev an
 $ curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.9.0/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 ```
 
-#### Install Minikube MacOSX Binary
+#### Install Minikube MacOS Binary
 
 ```sh
 $ curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.9.0/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
