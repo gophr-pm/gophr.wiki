@@ -1,3 +1,5 @@
+# Indexer
+
 The indexer is a core component of the Gophr infrastructure and is located in the main `gophr` repo in `gophr/indexer`.
 
 ### Responsibility
