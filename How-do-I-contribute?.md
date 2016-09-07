@@ -4,7 +4,7 @@ In order to contribute to the Gophr project you will need to do a few things, he
 
 1. [Setup Dev Environment](https://github.com/skeswa/gophr/wiki/How-to-contribute#setting-up-dev-evironment)
 2. All PRs must include tests
-3. If your PR also breaks any tests, you will need to fix them
+3. If your PR breaks any tests, you will need to fix them
 3. PR 
 
 
