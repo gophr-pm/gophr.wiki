@@ -157,7 +157,7 @@ Then try hitting `https://MINIKUBE_IP:30443` to get the dev web page up.
 
 You can also try making a mock go get request your local dev by running:
 ```sh
-$ go get --insecure https://MINIKUBE_IP:30443/$REPO_NAME/$AUTHOR_NAME@(semver or SHA)
+$ go get --insecure https://${minikube ip}:30443/$REPO_NAME/$AUTHOR_NAME@(semver or SHA)
 ```
 
 > The @ at the end of the url is optional, you don't need to use it unless you're specifying a version
